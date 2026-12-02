@@ -310,7 +310,7 @@ For security reasons, passwords and private environment configuration should not
 
 |---|---|
 
-|||Afrianna Nelson – Public Website Development|||
+|||Afrianna Nelson 20253880– Public Website Development|||
 
 
 
@@ -334,7 +334,7 @@ Collaborated on integrating the public website into the Laravel application.
 
 
 
-|||Gabrielle Lewis – Administrative System Development|||
+|||Gabrielle Lewis 20243315 – Administrative System Development|||
 
 
 
@@ -431,10 +431,21 @@ The PHP, SQL, HTML and CSS submitted for the project were written by the student
 \- Use HTTPS when deploying the application publicly, particularly for PWA functionality.
 
 
+## **## 11.Certification Statement**
+
+We certify that this project was developed through the contributions of both team members. We have reviewed the application and understand the features and code implemented as part of this project.
+
+Team Members:
+
+Afrianna Nelson
+Signature: A.Nelson
+
+Gabrielle Lewis
+Signature: G.Lewis
+
+Date: 1/12/2026.
 
 \---
-
-
 
 \*\*DUO8 – UCC Information Technology Department Portal\*\*
 
